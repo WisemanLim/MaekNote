@@ -106,6 +106,7 @@ android/.gradle/
 android/app/build/
 android/local.properties
 android/key.properties
+*.iml
 ## 서명/시크릿 — 절대 커밋 금지 / never commit signing material
 *.jks
 *.keystore

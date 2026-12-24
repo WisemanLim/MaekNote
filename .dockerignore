@@ -8,5 +8,8 @@ dist/
 ios/Pods/
 macos/Pods/
 android/.gradle/
+android/key.properties
+**/*.jks
+**/*.keystore
 test/impl/
 **/.DS_Store

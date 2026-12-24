@@ -71,9 +71,9 @@
 ### 3-5. CI Secrets (release.yml)
 | Secret | 내용 | 없을 때 |
 |--------|------|---------|
-| `ENV_PROD` | `.env.prod` 전체 내용 | `.env.example` 로 빌드 |
-| `ANDROID_KEYSTORE_B64` | `base64 -i upload-keystore.jks` | 디버그 키 서명 |
-| `ANDROID_KEY_PROPERTIES` | key.properties 내용 (`storeFile=upload-keystore.jks`) | 디버그 키 서명 |
+| `ENV_PROD` | `.env.prod` 전체 내용 (앱 바이너리에 포함되어 추출 가능 — 비밀 금지) | `.env.example` 로 빌드 |
+| `ANDROID_KEYSTORE_B64` | `base64 -i upload-keystore.jks` | 태그 릴리스: macOS·iOS·Android 잡 실패 / 수동 실행: 디버그 키 서명 |
+| `ANDROID_KEY_PROPERTIES` | key.properties 내용 (`storeFile=upload-keystore.jks`) | 위와 같음 |
 
 macOS 공증·iOS 배포 서명·Windows 코드 서명은 CI 에 넣지 않았다 — 인증서를 확보한 뒤 §3-1·3-2·3-4 단계를 워크플로에 추가.
 
